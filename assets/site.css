@@ -92,3 +92,8 @@ main{padding-top:118px}.hero{margin-top:-118px;padding-top:134px}
 .home::before{content:none}
 @media(max-width:760px){.pw{margin-top:-118px;padding-top:140px}.home{margin-top:0;padding-top:48px}}
 @media(max-width:760px){.home{padding-top:88px}.inns{padding-top:48px}.inns::after{background:#0008}}
+/* Pipeworks studio photo behind the first section */
+.pw{position:relative;isolation:isolate;overflow:hidden;min-height:68svh;background:#141416}
+.pw .bg{object-position:60% 30%}
+.pw::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#000b,#0000 130px),linear-gradient(90deg,#000d 10%,#0007 45%,#0003)}
+@media(max-width:760px){.pw{min-height:60svh}.pw .bg{object-position:77% 0}.pw::after{background:#000a}}
