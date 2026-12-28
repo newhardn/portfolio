@@ -86,3 +86,9 @@ main{padding-top:118px}.hero{margin-top:-118px;padding-top:134px}
 .inns{background:#000}
 .inns::before{content:none}
 .inns::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#000b,#0000 65%)}
+/* Home page order: Pipeworks bar under the header, then projects */
+.pw{margin-top:-76px;padding-top:108px}
+.home{margin-top:0;padding-top:64px}
+.home::before{content:none}
+@media(max-width:760px){.pw{margin-top:-118px;padding-top:140px}.home{margin-top:0;padding-top:48px}}
+@media(max-width:760px){.home{padding-top:88px}.inns{padding-top:48px}.inns::after{background:#0008}}
